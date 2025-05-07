@@ -43,7 +43,7 @@
 		"framer-motion": "^10.18.0",
 		"gray-matter": "^4.0.3",
 		"html2canvas": "^1.4.1",
-		"lucide-react": "^0.378.0",
+		"lucide-react": "^0.508.0",
 		"mdast-util-to-string": "^4.0.0",
 		"mdx-annotations": "^0.1.1",
 		"mxcn": "^2.0.0",
